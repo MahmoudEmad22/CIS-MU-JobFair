@@ -20,11 +20,13 @@ const STUDY_LEVELS = [
   { value: '1st Year', label: '1st Year' },
   { value: '2nd Year', label: '2nd Year' },
   { value: '3rd Year', label: '3rd Year' },
-  { value: '4th Year', label: '4th Year' }
+  { value: '4th Year', label: '4th Year' },
+  { value: 'Graduated', label: 'Graduated' }
 ];
 
 const TECH_FIELDS = [
-  { value: 'Web Development', label: 'Web Development' },
+  { value: 'Back-end Development', label: 'Back-end Development' },
+  { value: 'Front-end Development', label: 'Front-end Development' },
   { value: 'Mobile Development', label: 'Mobile Development' },
   { value: 'Data Science', label: 'Data Science' },
   { value: 'AI / Machine Learning', label: 'AI / Machine Learning' },
